@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="assistant">
+    <div class="logo">Assistant</div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Ask me anything..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="chat">
+      <div class="message assistant-msg">
+        Hi, I'm your assistant. How can I help?
+      </div>
+      <div id="chatArea" class="message-area"></div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
